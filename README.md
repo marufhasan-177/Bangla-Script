@@ -5,9 +5,6 @@ A simple, educational programming language with Bengali keywords, designed to ma
 #developers 
        name               id
 1. Md Maruf hasan     [241-15-177]
-2. Nabil Nowsad Khan  [241-15-792]
-3. Sajidur Rahman     [232-15-889]
-4. Tanvir Hasan Nahid [232-15-560]
 
 
 ## 📋 Features
