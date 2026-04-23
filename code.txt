@@ -1,0 +1,25 @@
+dekhao("===================================================================
+===================== Bangla-Script ===============================
+================== Version - v.01.00.1 ============================
+===================================================================
+");
+
+
+purno a, b;
+dekhao("Enter the value of 'a': ");
+neo(a);
+dekhao("Enter the value of b : ");
+neo(b);
+purno c = a + b, d = a-b, e= a*b, f = a/b;
+dekhao("a + b = ", c, "
+a - b = ", d,"
+a*b = ", e,"
+a/b =",f ,"
+");
+
+jodi a % 2 eq 0
+dekhao("a is Even", "\n");
+nahole
+dekhao("a is Odd", "\n");
+
+
